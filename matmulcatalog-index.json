@@ -1,0 +1,169 @@
+{
+  "spec": "matmulcatalog-index/1",
+  "name": "MetaFlip",
+  "authors": [
+    "MetaFlip"
+  ],
+  "licence": "none",
+  "citation": "MetaFlip, Exact matrix multiplication certificates over the rationals, 2026, https://github.com/tungsten-lang/metaflip-gf2",
+  "layout": "sparse-rows",
+  "c_order": "column-major",
+  "schemes": [
+    {
+      "path": "schemes/2x22x29_m899_Q.json.gz",
+      "format": [
+        2,
+        22,
+        29
+      ],
+      "rank": 899,
+      "class": "Q",
+      "sha256": "44651392a66068f14693dcd126e7bac176a0e8ebe1e7349beb88e53291558bdc",
+      "json_sha256": "04511f041a7da360c4df3bf69b020941afd4b47d31e630d436bd131c3f2e09a2"
+    },
+    {
+      "path": "schemes/3x19x24_m991_Z.json.gz",
+      "format": [
+        3,
+        19,
+        24
+      ],
+      "rank": 991,
+      "class": "Z",
+      "sha256": "7e12271773416510be8affa09e17e8ed6ef5d312de2a1a49ee4345e892d6cbf4",
+      "json_sha256": "aa60b6bcbd87ba93a171192f742d7e9068d190894f4f5c8ab2a7ce482bf7e85b"
+    },
+    {
+      "path": "schemes/3x19x27_m1120_Q.json.gz",
+      "format": [
+        3,
+        19,
+        27
+      ],
+      "rank": 1120,
+      "class": "Q",
+      "sha256": "1e948641068457293f365e34de907c06435f69983a29ca3a17285e3df67b0548",
+      "json_sha256": "f20cb041fb0a48ca863a5df5a2c60382eecbf5631c93898abb94d6968fe68695"
+    },
+    {
+      "path": "schemes/3x19x29_m1204_Q.json.gz",
+      "format": [
+        3,
+        19,
+        29
+      ],
+      "rank": 1204,
+      "class": "Q",
+      "sha256": "d8513e7294820d9d53f42ee1775fa46f57d1fcad3f7686f3b796fc93e42cf229",
+      "json_sha256": "f7e9ca63155cbc55dfd8fb0d6fcd60e273f496105aba94be80059ce4ee859eb2"
+    },
+    {
+      "path": "schemes/3x19x30_m1245_Q.json.gz",
+      "format": [
+        3,
+        19,
+        30
+      ],
+      "rank": 1245,
+      "class": "Q",
+      "sha256": "f8af9681b054e8a4ff214ab7879362e46c69fab6aba41ab718f3b2994d079ff7",
+      "json_sha256": "488a5a3e98f7421cef0df89eb6e07b2b12ec811b45c0028bb7571f49811be784"
+    },
+    {
+      "path": "schemes/3x20x23_m999_Q.json.gz",
+      "format": [
+        3,
+        20,
+        23
+      ],
+      "rank": 999,
+      "class": "Q",
+      "sha256": "16fba9964b81d08922c8900540d872d906a121b58b2d339a58c8255b35302249",
+      "json_sha256": "a7c76ec9f565336470d0f7dc9f985285947fefe59470dda25a045bf3315a7d14"
+    },
+    {
+      "path": "schemes/3x21x23_m1049_Q.json.gz",
+      "format": [
+        3,
+        21,
+        23
+      ],
+      "rank": 1049,
+      "class": "Q",
+      "sha256": "6ea37d09c32a481d03fa0d2c743a1cd17d21666fcff464336b12477580b49628",
+      "json_sha256": "aaa42075cf0b2d4ce059e5818a892e954b09c431f809561e9050bdaf501a48da"
+    },
+    {
+      "path": "schemes/3x28x31_m1826_Q.json.gz",
+      "format": [
+        3,
+        28,
+        31
+      ],
+      "rank": 1826,
+      "class": "Q",
+      "sha256": "d3becddbd3c0857408f70470c25416eb4792f25705837a703131ded82ca07731",
+      "json_sha256": "47800b02b8a644ad686da23fdee00c572eb6fe923afb61fff758c6c014d9d253"
+    },
+    {
+      "path": "schemes/4x11x29_m866_Z.json.gz",
+      "format": [
+        4,
+        11,
+        29
+      ],
+      "rank": 866,
+      "class": "Z",
+      "sha256": "e6af19291b3264db23ed7d06a459c1a752d8f9c7b4552a3eae5a8adb12796558",
+      "json_sha256": "8c74b7d7a633aa9fc4f071f50e4634a25b2763babf1bb810c53f4dec50fac02b"
+    },
+    {
+      "path": "schemes/5x7x23_m568_ZT.json.gz",
+      "format": [
+        5,
+        7,
+        23
+      ],
+      "rank": 568,
+      "class": "ZT",
+      "sha256": "ca4d1a6236134ccb5602c942744d16106f76a093c42aefd22565705074bc207b",
+      "json_sha256": "89074373f1be4871b2dd5c357a18c05d6e855aeea34b4b8384ecddc24d5a560a"
+    },
+    {
+      "path": "schemes/5x7x24_m582_ZT.json.gz",
+      "format": [
+        5,
+        7,
+        24
+      ],
+      "rank": 582,
+      "class": "ZT",
+      "sha256": "43ac60c371086ed46ed04e6ebe8862ed99de1308432db7d968d8bdb67c67f4a5",
+      "json_sha256": "02a22a22a59c78601efbbe8fac56722cfe1b0fbc1616942449a9deafa0dddd62"
+    },
+    {
+      "path": "schemes/5x7x25_m617_Z.json.gz",
+      "format": [
+        5,
+        7,
+        25
+      ],
+      "rank": 617,
+      "class": "Z",
+      "sha256": "d1f6856da7a317c3d6f95abc89fc14fabeeca2b3aa47b3587dd50c14255ed10a",
+      "json_sha256": "5e5c9a4cd2239f9c77da421b1284932a7e93ee9189fc4d9a31e0ebf544619e24"
+    },
+    {
+      "path": "schemes/11x28x29_m5160_Q.json.gz",
+      "format": [
+        11,
+        28,
+        29
+      ],
+      "rank": 5160,
+      "class": "Q",
+      "sha256": "a199ab676d4dd7342f869b1057358881ab9cc2a3054502f088963b0198bb1ba5",
+      "json_sha256": "fbe228025f00fe9aca03617144e7f26aec163ac74e07de8993f0a02990d97243"
+    }
+  ]
+}
